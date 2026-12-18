@@ -47,7 +47,7 @@ _10 of 100 columns are shown_
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos92m1](https://hub.docker.com/r/ersiliaos/eos92m1)
 - **Docker Architecture:** `AMD64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos92m1.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos92m1.zip)
-- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos92m1_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos92m1_v2.sif)
+- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos92m1_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos92m1_v1.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `49`
